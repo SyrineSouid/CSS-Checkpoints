@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Syrine's Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/7867/7867852.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header"> 
+        <b>Syrine Souid's Portfolio</b><br>
+        <b>Electrical, IoT & Embedded Systems Engineer</b>
+        <br><br>
+        <nav>
+            <a href="#Home">Home</a> |
+            <a href="#About">About</a> |
+            <a href="#Work">Work</a> |
+            <a href="#Resume">Resume</a> |
+            <a href="#Contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="Home">
+            <h2>Hi, I am Syrine Souid</h2>
+            <h3>Electrical, IoT & Embedded Systems Engineer</h3>
+            <p>Electrical engineering graduate specializing in real-time connected systems, microcontrollers, and cloud architectures (AWS IoT Core).</p>
+            <p>Here is a quick introduction:</p>
+            <audio controls>
+                <source src="Intro.m4a" type="audio/mpeg">
+            </audio>
+        </section>
+
+        <section id="About">
+            <h2><i>Bio</i></h2>
+            <p>
+                I am an Electrical Engineering graduate from the National Engineering School of Sfax (ENIS) specializing in embedded systems, IoT architectures, and software development. <br>
+                I build end-to-end connected solutions that bridge hardware sensors and custom PCBs with cloud platforms like AWS using MQTT and LoRa. <br>
+                Currently, I am expanding my expertise into AI and web development to create intelligent interfaces for connected systems.
+            </p>
+            <img src="./me.jpg" alt="MyPhoto" width="200px">
+        </section>
+
+        <section id="Work">
+            <h2><i>Work</i></h2>
+            <p>Here are some of the projects that I worked on : </p>
+            <ol>
+                <li>Real-Time IoT Monitoring System — IrWise</li>
+                <li>Autonomous Automotive Obstacle Detection System</li>
+                <li>Connected Chessboard</li>
+                <li>Anti-Scale System PCB Design</li>
+                <li>AI & Web Development Projects — GoMyCode</li>
+            </ol>
+            <p>You can check my GitHub account to see my projects :
+                <a href="https://github.com/SyrineSouid" target="_blank">GitHub account</a>
+            </p>
+        </section>
+        
+        <section id="Resume">
+            <h2><i>Resume</i></h2>
+            <h3>Technical Skills Overview : </h3>
+            <table border="2" cellpadding="8">
+                <tr>
+                    <th>Domain</th>
+                    <th>Technologies & Tools</th>
+                    <th>Key Applications</th>
+                </tr>
+                <tr>
+                    <td id="Domain"><strong>Embedded Systems</strong></td>
+                    <td>STM32, Raspberry Pi (Pico W), ESP32, ADC</td>
+                    <td>Real-time sensor acquisition & Hardware control</td>
+                </tr>
+                <tr>
+                    <td id="Domain"><strong>IoT &amp; Cloud</strong></td>
+                    <td>AWS IoT Core, MQTT, LoRa, 3G</td>
+                    <td>Wireless telemetry &amp; cloud architecture</td>
+                </tr>
+                <tr>
+                    <td id="Domain"><strong>Programming &amp; Web</strong></td>
+                    <td>C, C++, Python (PyQt5, NumPy, Pandas), HTML5</td>
+                    <td>Firmware, desktop GUIs &amp; web interfaces</td>
+                </tr>
+                <tr>
+                    <td id="Domain"><strong>Hardware &amp; Dev Tools</strong></td>
+                    <td>Altium Designer, KiCad, Git &amp; GitHub, VS Code</td>
+                    <td>Custom PCB design &amp; version control</td>
+                </tr>
+            
+            </table><br>
+            <a href="CV_SOUID_SYRINE.pdf" target="_blank">Check my Resume here </a>
+        </section>
+
+        <section id="Contact">
+            <h2>Contact Me</h2>
+            <form action="">
+                <table>
+                    <tr>
+                        <td><label ><b>First Name</b></label></td>
+                        <td><input type="text" placeholder="Enter your first name"></td>
+                    </tr>
+
+                    <tr>
+                        <td><label ><b>Last Name</b></label></td>
+                        <td><input type="text" placeholder="Enter your last name"></td>
+                    </tr>
+
+                    <tr>
+                        <td><label><b>Email</b></label></td>
+                        <td><input type="email" placeholder="Enter a valid email"></td>
+                    </tr>
+
+                    <tr>
+                        <td><label><b>Password</b></label></td>
+                        <td><input type="password" placeholder="Enter a strong password"></td>
+                    </tr>
+
+                    <tr>
+                        <td><label><b>Gender</b></label></td>
+                        <td>
+                            <input type="radio" name="Gender" >Male
+                            <input type="radio" name="Gender" >Female
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td><label><b>Subject</b></label></td>
+                        <td>
+                            <input type="checkbox" >AI Dev
+                            <input type="checkbox" >IoT & Embedded Systems
+                            <input type="checkbox" >Hardware & Electronics
+                            <input type="checkbox" >Others
+                        </td>                             
+                    </tr>
+
+                    <tr>
+                        <td><label><b>Message</b></label></td>
+                        <td><textarea rows="18" cols="70" placeholder="Enter your request here..."></textarea></td>
+                    </tr>
+                    <tr>
+                        <td colspan="2" align="center"><button type="submit"><b>Submit</b></button></td>
+                    </tr>
+                </table>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <b>© 2026 Syrine Souid. All rights reserved.</b>
+    </footer>
+</body>
+</html>

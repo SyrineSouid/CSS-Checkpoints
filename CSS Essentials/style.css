@@ -1,0 +1,123 @@
+html{
+    background-color: rgb(189, 184, 184);
+}
+nav{
+    display:inline;
+    a{
+        color: rgb(177, 0, 97);}
+}
+
+body{
+    font-family:'Roboto';
+    text-align:justify;
+    padding: 30px;
+}
+
+.header {
+    color: rgb(87, 46, 66);
+    font-size: 30px;
+    text-align: center;
+    background-color: #a7c7d3;
+    padding: 10px;
+    margin: 20px;
+}
+
+
+body h1,h2{
+    color: rgba(211, 104, 163, 0.801);
+    font-size: 30px;
+    font-style: italic;
+}
+
+body h3{
+    color: rgb(90, 2, 56);
+    font-size: 20px;
+    font-style: italic ;
+    text-decoration: underline;
+    text-decoration-color: rgb(223, 43, 148);
+}
+
+body section{
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    display: flex;
+    flex-direction: column;
+}
+
+section textarea{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+section a
+    {
+        color: rgb(43, 157, 223);
+        font-size: 20px;
+        text-decoration: none;
+    }
+
+section img{
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+audio{
+    width: 40%;
+    align-self: center;
+    margin-top: 10px;
+    color: rgb(223, 43, 148);
+}
+
+#Resume table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    th{
+   
+        background-color: rgba(218, 62, 153, 0.952);
+        text-align: center;
+        text-decoration: underline;
+    }
+    #Domain
+    {
+        text-align: justify;
+        background-color: rgba(248, 115, 192, 0.952);
+    }
+    td{
+        text-align: center;
+        font-style: italic;
+    }
+}
+#Contact form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    border:auto; border-radius: 10px;
+    background-color: #badfee;
+}
+
+button:hover{
+    color: rgb(94, 0, 0);
+    background-color: rgb(212, 146, 243);
+}
+form ::placeholder{
+    color: rgb(131, 5, 66);
+    font-size: 14px;
+    font-style: italic;
+    }
+
+footer{
+    background-color: #a7c7d3;
+    padding: 10px;
+    text-align: center;
+    color: rgb(87, 46, 66);
+    font-size: 20px;
+    margin: 20px;
+}
