@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en"> 
+<head>    
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">   
+    <title>La Cucina di Syrina</title>
+    <link rel="icon" type="png" href="https://static.thenounproject.com/png/1092662-200.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>   
+    <header>
+        <nav class="navbar navbar-expand-lg custom-navbar sticky-top">
+            <div class="container">
+                <!-- Restaurant Name on the Left -->
+                <a class="navbar-brand fw-bold d-flex align-items-center" href="#home">
+                    <img src="https://cdn-icons-png.flaticon.com/512/9638/9638472.png" alt="Restaurant Logo" max-width="50" height="50" class="me-2">
+                    La Cucina di Syrina
+                </a>
+
+                <!-- Navigation Links on the Right -->
+                <div class="collapse navbar-collapse" id="restaurantNavbar">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#Appetizers">Menu</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about-us">About Us</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero d-flex justify-content-center align-items-center text-center text-white">
+        <div class="container">
+               <a href="#menu" class="btn btn-light">Ciao Ragazzi!</a>
+        </div>
+    </section>
+
+
+    <!-- 3. MENU SECTION (Your 3-Course Tri-Fold Grid) -->
+    <main class="container my-5" id="menu">
+        <div class="menu-board p-4 p-md-5 shadow-sm">
+            <div class="text-center mb-5">
+                <p class="text-muted fst-italic">~ Our Signature Selection ~</p>
+                <hr class="w-25 mx-auto">
+            </div>
+
+            <!-- Bootstrap 3-Column Grid: 1 Column per Course -->
+            <div class="row g-4">
+
+                <!-- COLUMN 1: APPETIZERS -->
+                <div class="col-lg-4">
+                    <div class="course-column h-100 p-3">
+                        <h3 class="text-center text-uppercase border-bottom pb-2 mb-4">Appetizers</h3>
+                        <ul class="list-unstyled menu-list">
+                            <li class="mb-3">
+                                <div class="d-flex justify-content-between fw-bold">
+                                    <span>Caprese Salad</span>
+                                    <span class="price">$12</span>
+                                </div>
+                                <p class="small text-muted mb-0">Fresh tomatoes, mozzarella, and basil drizzled with balsamic glaze.</p>
+                            </li>
+                            <li class="mb-3">
+                                <div class="d-flex justify-content-between fw-bold">
+                                    <span>Original Bruschetta</span>
+                                    <span class="price">$10</span>
+                                </div>
+                                <p class="small text-muted mb-0">Grilled rustic bread rubbed with garlic, diced tomatoes, olive oil, and basil.</p>
+                            </li>
+                            <li>
+                                <div class="d-flex justify-content-between fw-bold">
+                                    <span>Crispy Calamari</span>
+                                    <span class="price">$15</span>
+                                </div>
+                                <p class="small text-muted mb-0">Lightly breaded calamari rings served with house marinara and lemon wedges.</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- COLUMN 2: MAIN COURSES -->
+                <div class="col-lg-4">
+                    <div class="course-column h-100 p-3">
+                        <h3 class="text-center text-uppercase border-bottom pb-2 mb-4">Main Courses</h3>
+                                                
+                        <ul class="list-unstyled menu-list">
+                            <li class="mb-3">
+                                <div class="d-flex justify-content-between fw-bold">
+                                    <span>Grilled Salmon</span>
+                                    <span class="price">$24</span>
+                                </div>
+                                <p class="small text-muted mb-0">Salmon fillet seasoned and grilled to perfection, served with lemon butter sauce.</p>
+                            </li>
+                            <li class="mb-3">
+                                <div class="d-flex justify-content-between fw-bold">
+                                    <span>Spaghetti Carbonara</span>
+                                    <span class="price">$19</span>
+                                </div>
+                                <p class="small text-muted mb-0">Al dente spaghetti tossed with egg yolks, Pecorino Romano, crispy guanciale, and black pepper.</p>
+                            </li>
+                            <li>
+                                <div class="d-flex justify-content-between fw-bold">
+                                    <span>Wild Mushroom Risotto</span>
+                                    <span class="price">$21</span>
+                                </div>
+                                <p class="small text-muted mb-0">Creamy Arborio rice slow-cooked with porcini mushrooms, parmesan, and truffle oil.</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- COLUMN 3: DESSERTS -->
+                <div class="col-lg-4">
+                    <div class="course-column h-100 p-3">
+                        <h3 class="text-center text-uppercase border-bottom pb-2 mb-4">Desserts</h3>
+                        <ul class="list-unstyled menu-list">
+                            <li class="mb-3">
+                                <div class="d-flex justify-content-between fw-bold">
+                                    <span>Chocolate Fondue</span>
+                                    <span class="price">$13</span>
+                                </div>
+                                <p class="small text-muted mb-0">Assorted fresh fruits and marshmallows served with rich melted chocolate fondue.</p>
+                            </li>
+                            <li class="mb-3">
+                                <div class="d-flex justify-content-between fw-bold">
+                                    <span>Classic Tiramisu</span>
+                                    <span class="price">$10</span>
+                                </div>
+                                <p class="small text-muted mb-0">Layers of espresso-soaked ladyfingers and whipped mascarpone dusted with cocoa.</p>
+                            </li>
+                            <li>
+                                <div class="d-flex justify-content-between fw-bold">
+                                    <span>Panna Cotta</span>
+                                    <span class="price">$9</span>
+                                </div>
+                                <p class="small text-muted mb-0">Silky vanilla bean cream dessert topped with a sweet mixed-berry coulis.</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    <br>
+    <section class="text-center mb-5">
+        <p class="text-muted">First-time guests enjoy a complete menu for <del>$40</del> <strong>$28</strong></p>
+        <hr class="w-25 mx-auto">
+    </section>
+
+    <section id="about" class="py-5">
+            <div class="container">
+                <h2 class="text-center mb-4"><u>About Us</u></h2>
+                <p class="lead text-center">La Cucina di Syrina serves Italian-inspired favorites made for sharing and enjoying together.</p>
+                <p class="text-center">Every dish is prepared fresh daily using simple, authentic ingredients and traditional family recipes.</p>
+    class="d-flex align-items-center gap-3">
+                <a href="#" class="text-white fs-5" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="text-white fs-5" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="text-white fs-5" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            </div>
+        </section>
+
+    <section id="contact" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Contact Us</h2>
+            <p class="text-center">Have questions or want to make a reservation? Reach out to us!</p>
+            <p class="text-center"><a href="contact.html" target="_blank">Contact us for reservations</a></p>
+        </div>
+    </section>
+
+
+
+    <footer id="contact">
+        <p class="text-center">© 2026 La Cucina di Syrina. All rights reserved.</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

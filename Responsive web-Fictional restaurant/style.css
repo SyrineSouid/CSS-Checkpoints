@@ -1,0 +1,35 @@
+.custom-navbar {
+  background-color: #041046;
+}
+
+.container a,#restaurantNavbar {
+  font-family: 'brush script mt', cursive;
+  font-size: 30px;
+  color: white;
+}
+
+main section {
+    padding: 20px;
+    font-style: italic;
+    font-size: 15px;
+    color: #46041a;
+    text-align: center;
+}
+
+main {
+    list-style-position: inside;
+    padding: 20px;
+    margin: 20px;
+    ul{
+        flex-direction: column;
+        flex-wrap: wrap;
+    }
+}
+
+.hero {
+    
+    a{font-family:'italian script', cursive;
+    color:hsl(340, 98%, 24%);}
+    height: 250px;
+    background:url('https://static.vecteezy.com/system/resources/previews/080/151/397/non_2x/whimsical-italian-food-doodles-quirky-icons-of-italian-food-in-simple-crayon-and-sketch-style-trendy-art-for-menus-and-dinner-brunch-invitations-la-dolce-vita-hand-drawn-illustration-free-vector.jpg') center/cover;
+}
