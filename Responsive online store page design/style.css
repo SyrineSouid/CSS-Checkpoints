@@ -146,9 +146,9 @@ img {
   color: var(--accent-gold) !important;
 }
 
-/* ================= HERO SECTION ================= */
+
 .hero {
-  background-color: #2b2623; /* Warm espresso fallback until store.jpg is added */
+  background-color: #2b2623; 
   background-image: linear-gradient(rgba(28, 27, 26, 0.55), rgba(28, 27, 26, 0.55)), url('images/store.jpg');
   background-size: cover;
   background-position: center;
