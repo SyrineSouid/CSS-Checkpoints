@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SYSY Perfumes | The Scent Library</title>
+  <link rel="icon" type="image/png" href="store-images/favicon.png">
+  <link href="https://jsdelivr.net" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<script src="https://jsdelivr.net"></script>
+<body>
+
+  <!-- ================= HEADER & RESPONSIVE NAVBAR ================= -->
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <!-- Brand Logo -->
+        <a class="navbar-brand" href="#home">
+          <img src="store-images/logo.jpg" alt="SYSY Perfumes Logo" class="logo">
+        </a>
+
+        <!-- Bootstrap Mobile Hamburger Toggle Button -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#sysyNavbar" aria-controls="sysyNavbar" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navigation Links -->
+        <div class="collapse navbar-collapse justify-content-end" id="sysyNavbar">
+          <ul class="navbar-nav gap-lg-4 text-center py-3 py-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#products">Scent Library</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#boutique">Our Boutique</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section id="home" class="hero">
+    <div class="hero-overlay">
+      <div class="container hero-grid">
+        <!-- Left Side: Text -->
+        <div class="hero-content">
+          <span class="hero-subtitle">Haute Parfumerie</span>
+          <h1>Curated Scents for Every Chapter</h1>
+          <p>Discover SYSY Perfumes—an intimate library of warm vanilla, delicate sakura, timeless florals, and crisp botanical fragrances.</p>
+          <a href="#products" class="btn-custom btn-gold">Explore the Collection</a>
+        </div>
+
+        <!-- Right Side: Auto-Playing Video Showcase -->
+        <div class="hero-media">
+          <video autoplay muted loop playsinline poster="store-images/store.jpg">
+            <source src="store-images/hero-video.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PRODUCT SECTION (4 CARDS) ================= -->
+  <section id="products" class="products-section">
+    <div class="container">
+      <!-- Section Heading -->
+      <div class="section-header text-center">
+        <span class="section-tag">The Scent Library</span>
+        <h2>Signature Fragrances</h2>
+        <p>Four distinct editions crafted for warmth, grace, and everyday radiance.</p>
+      </div>
+
+      <!-- Responsive Product Grid -->
+      <div class="product-grid">
+
+        <!-- Product Card 1: Vanilla -->
+        <article class="product-card">
+          <div class="product-image">
+            <span class="badge-tag">Bestseller</span>
+            <img src="store-images/perfume1.jpg" alt="SYSY No. 01 Vanille Velours">
+          </div>
+          <div class="product-info">
+            <span class="edition-number">No. 01 • Warm Vanilla</span>
+            <h3>Vanille Velours</h3>
+            <p class="scent-notes">Madagascar Vanilla • Tonka • Cashmere</p>
+            <p class="product-desc">Creamy, sunlit vanilla wrapped in soft cashmere woods and warm golden amber.</p>
+            <span class="product-price">$145.00</span>
+            <a href="#shop-vanille" class="btn-custom btn-dark-full">Shop Now</a>
+          </div>
+        </article>
+
+        <!-- Product Card 2: Sakura -->
+        <article class="product-card">
+          <div class="product-image">
+            <span class="badge-tag">Limited</span>
+            <img src="store-images/perfume2.jpg" alt="SYSY No. 02 Sakura Mist">
+          </div>
+          <div class="product-info">
+            <span class="edition-number">No. 02 • Delicate Sakura</span>
+            <h3>Sakura Mist</h3>
+            <p class="scent-notes">Cherry Blossom • White Peach • Musk</p>
+            <p class="product-desc">Airy spring cherry blossoms softened with dewy white peach and sheer skin musk.</p>
+            <span class="product-price">$135.00</span>
+            <a href="#shop-sakura" class="btn-custom btn-dark-full">Shop Now</a>
+          </div>
+        </article>
+
+        <!-- Product Card 3: Classy Feminine -->
+        <article class="product-card">
+          <div class="product-image">
+            <img src="store-images/perfume3.jpeg" alt="SYSY No. 03 Soirée Blanche">
+          </div>
+          <div class="product-info">
+            <span class="edition-number">No. 03 • Classy Feminine</span>
+            <h3>Soirée Blanche</h3>
+            <p class="scent-notes">Velvet Iris • Damask Rose • Sandalwood</p>
+            <p class="product-desc">A poised, timeless bouquet of velvety iris and rose over creamy sandalwood.</p>
+            <span class="product-price">$155.00</span>
+            <a href="#shop-soiree" class="btn-custom btn-dark-full">Shop Now</a>
+          </div>
+        </article>
+
+        <!-- Product Card 4: Fresh -->
+        <article class="product-card">
+          <div class="product-image">
+            <span class="badge-tag">New</span>
+            <img src="store-images/perfume4.jpeg" alt="SYSY No. 04 Rosée Matinale">
+          </div>
+          <div class="product-info">
+            <span class="edition-number">No. 04 • Crisp & Fresh</span>
+            <h3>Rosée Matinale</h3>
+            <p class="scent-notes">Bergamot • White Tea • Neroli</p>
+            <p class="product-desc">Crisp Mediterranean citrus and crushed white tea leaves for a clean, effortless glow.</p>
+            <span class="product-price">$130.00</span>
+            <a href="#shop-rosee" class="btn-custom btn-dark-full">Shop Now</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= BOUTIQUE / BRAND STORY SECTION ================= -->
+  <section id="boutique" class="boutique-section">
+    <div class="container">
+      <div class="boutique-grid">
+        <div class="boutique-image">
+          <img src="store-images/boutique.jpeg" alt="Inside the SYSY Perfumes Boutique">
+        </div>
+        <div class="boutique-text">
+          <span class="section-tag">The Atelier</span>
+          <h2>Crafted in Small Batches</h2>
+          <p>At SYSY Perfumes, every bottle is designed as a wearable memory. Step into our minimalist boutique or explore online to experience bespoke perfumery blended with sustainably sourced botanical oils.</p>
+          <a href="#contact" class="btn-custom btn-outline-dark">Visit Our Store</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer id="contact" class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Column 1: Brand Info -->
+        <div class="footer-brand">
+          <h3>SYSY PERFUMES</h3>
+          <p>Timeless luxury fragrances crafted to leave a soft, unforgettable impression.</p>
+        </div>
+
+        <!-- Column 2: Navigation Links -->
+        <div class="footer-links">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Scent Library</a></li>
+            <li><a href="#boutique">Our Boutique</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Contact Info -->
+        <div class="footer-contact">
+          <h4>Boutique & Contact</h4>
+          <p>Email: hello@sysyperfumes.com</p>
+          <p>Hours: Mon – Sat, 10:00 AM – 8:00 PM</p>
+        </div>
+      </div>
+
+      <!-- Copyright Bar -->
+      <div class="footer-bottom text-center">
+        <p>&copy; 2026 SYSY Perfumes. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle (Required for Mobile Hamburger Menu) -->
+  <script src="https://jsdelivr.net"></script>
+</body>
+</html>

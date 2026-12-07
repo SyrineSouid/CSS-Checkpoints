@@ -1,0 +1,11 @@
+I created the SYSY Perfumes landing page out of my love for the world of perfumery and chic, feminine fragrances.
+
+I ccreated four signature scents blending warm vanilla, delicate sakura, timeless florals, and crisp fresh notes.
+
+For the visual identity, I chose a cream and metallic gold color palette paired with delicate bow-adorned bottle designs to give the brand a captivating, romantic, and high-end boutique feel.(And because I love bows too!)
+
+To bring this vision to life, I applied everything covered in the Responsive Web Design chapter:
+
+       - HTML5 & Semantic Structure
+       - Bootstrap 5 & Custom CSS
+       - CSS Grid & Media Queries
